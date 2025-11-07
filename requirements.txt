@@ -1,0 +1,15 @@
+# Web server
+gunicorn>=21.2
+
+# Core web and HTTP
+Flask>=2.3,<4
+requests>=2.31
+
+# Used directly in code (Flask depends on this too)
+Werkzeug>=2.3,<4
+
+# Optional: for goal spell-correction if enabled
+# pyspellchecker>=0.8
+
+# Load .env files automatically in dev/prod
+python-dotenv>=1.0
